@@ -1,1 +1,12 @@
-install
+## Linux
+
+
+
+
+
+
+
+
+
+
+## Windows
